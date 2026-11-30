@@ -58,7 +58,7 @@ def main():
     ConfusionMatrixDisplay.from_estimator(
         rf, X_test, y_test, display_labels=["No purchase", "Purchase"], cmap="Blues", colorbar=False, ax=ax
     )
-    ax.set_title("Random forest — test set")
+    ax.set_title("Random forest, test set")
     fig.tight_layout()
     fig.savefig(FIG / "confusion_matrix.png", dpi=150)
     plt.close(fig)
