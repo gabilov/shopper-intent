@@ -1,0 +1,60 @@
+{
+  "test": {
+    "Baseline (always 'no')": {
+      "accuracy": 0.8450932684509327,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pr_auc": 0.1549067315490673
+    },
+    "Logistic regression": {
+      "accuracy": 0.8609083536090836,
+      "precision": 0.5346358792184724,
+      "recall": 0.7879581151832461,
+      "f1": 0.6370370370370371,
+      "pr_auc": 0.644074375325499
+    },
+    "Decision tree": {
+      "accuracy": 0.8349553933495539,
+      "precision": 0.4815361890694239,
+      "recall": 0.8534031413612565,
+      "f1": 0.615675165250236,
+      "pr_auc": 0.6379020184395361
+    },
+    "Random forest": {
+      "accuracy": 0.8645579886455799,
+      "precision": 0.5425531914893617,
+      "recall": 0.8010471204188482,
+      "f1": 0.6469344608879493,
+      "pr_auc": 0.7153077697313807
+    }
+  },
+  "without_pagevalues": {
+    "Logistic regression": {
+      "accuracy": 0.6358475263584753,
+      "precision": 0.2611111111111111,
+      "recall": 0.7382198952879581,
+      "f1": 0.3857729138166895,
+      "pr_auc": 0.3171880248287846
+    },
+    "Random forest": {
+      "accuracy": 0.7149229521492295,
+      "precision": 0.2950191570881226,
+      "recall": 0.6047120418848168,
+      "f1": 0.3965665236051502,
+      "pr_auc": 0.3582707365800966
+    }
+  },
+  "top_features": {
+    "PageValues": 0.4658,
+    "ExitRates": 0.0847,
+    "ProductRelated_Duration": 0.073,
+    "BounceRates": 0.0551,
+    "ProductRelated": 0.0551,
+    "Administrative_Duration": 0.0387,
+    "Administrative": 0.0349,
+    "Month_Nov": 0.0306,
+    "Informational_Duration": 0.0148,
+    "Month_May": 0.0117
+  }
+}
